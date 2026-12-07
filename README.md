@@ -9,7 +9,7 @@
 - 搜索游戏，快速筛选
 
 ## 下载
-👉 [Release 下载页](https://github.com/你的用户名/youli-game-calendar/releases)
+👉 [Release 下载页](https://github.com/craigma887/youli-game-calendar/releases)
 
 ## 技术栈
 - 前端：单页 Web 日历页面
