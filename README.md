@@ -21,8 +21,3 @@
 - 个人开发者项目，用于原型验证
 - 图片、游戏信息来自公开 API，版权归原平台
 - 非商用
-
-## 构建
-- 前端源码在 frontend
-- Android 壳工程在 android-calendar
-- 后端代码在 backend
